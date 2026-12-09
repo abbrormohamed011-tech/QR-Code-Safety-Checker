@@ -90,5 +90,4 @@ _Add screenshots of the app here (a LOW result and a HIGH result)._
 This project is for educational purposes. Always be careful before opening links from unknown QR codes.
 
 ## Author
-
-Your Name · [LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/)
+JAMAL MOHAMED ABBROR· [LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/)
